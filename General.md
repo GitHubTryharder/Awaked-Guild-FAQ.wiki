@@ -1,22 +1,22 @@
-**Q: Do we have a guild TAG?**
+### Q: Do we have a guild TAG?
 
 A: Yes, it’s Golden [AWAKED] ([proof](https://imgur.com/a/wegzKsY))
 
 ***
 
-**Q: What's the URL of the Guild Website?**
+### Q: What's the URL of the Guild Website?
 
 A: http://awaked.ml
 
 ***
 
-**Q: How to apply for Guild officer?**
+### Q: How to apply for Guild officer?
 
 A: Do it [here](https://goo.gl/forms/m8g4UR1wswunWHc43) (Requirements: 4+ weeks membership; active in the guild chat; access to discord; working microphone)
 
 ***
 
-**Q: How to get Staff on the Awaked Discord?**
+### Q: How to get Staff on the Awaked Discord?
 
 A: 
 You can apply for Helper [here](https://goo.gl/forms/u1viU2t3LqCjw2Mm1)
@@ -25,7 +25,7 @@ You can apply for Helper [here](https://goo.gl/forms/u1viU2t3LqCjw2Mm1)
 
 ***
 
-**Q: I got a problem with a Guild member ! What can I do?**
+### Q: I got a problem with a Guild member ! What can I do?
 
 A: 1. Try to solve the problem with the person
 
