@@ -1,7 +1,6 @@
 **Q: Do we have a guild TAG?**
 
-A: Yes, it’s [AWAKED].
-
+A: Yes, it’s Golden [AWAKED].![](https://www.spigotmc.org/attachments/bildschirmfoto-2018-05-14-um-16-27-14-png.341700/)
 
 **Q: Is there a guild website?**
 
