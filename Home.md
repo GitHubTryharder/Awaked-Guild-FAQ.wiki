@@ -7,3 +7,7 @@
 ## Quick Links
 * Discord: https://discord.gg/shAx5YN
 * Website: http://awaked.ml
+
+# Categories:
+* [Discord Roles](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Discord-Roles)
+* [General](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/General)
