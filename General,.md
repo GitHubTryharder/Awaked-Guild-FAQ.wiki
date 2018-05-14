@@ -27,6 +27,7 @@ You can apply for Helper [here](https://goo.gl/forms/u1viU2t3LqCjw2Mm1)
 
 **Q: I got a problem with a Guild member ! What can I do?**
 
-A: - First try to solve the problem with the person
-     - If this doesn’t work you can send the Guild OWNER or a Officer a Private message on Discord. 
+A: 1. Try to solve the problem with the person
+
+     -If this doesn’t work you can send the Guild OWNER or a Officer a Private message on Discord. 
        They will try to help you :smiley:
