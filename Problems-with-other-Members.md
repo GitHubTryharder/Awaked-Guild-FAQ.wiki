@@ -1,4 +1,4 @@
-### Q: I got a problem with a Guild member ! What can I do?
+### Q: I got a problem with a Guild member! What can I do?
 
 A: Try to solve the problem with the person (That's the best way; just tell the person your opinion and try to make a Compromise)
 
