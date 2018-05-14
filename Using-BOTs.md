@@ -1,4 +1,4 @@
-### Q: How to use the music Bot?
+### Q: How to use the Music Bot?
 A: Go to the *#commands* channel and type `/musicbotcommands`
 
 ***
