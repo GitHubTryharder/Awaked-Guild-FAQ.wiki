@@ -9,5 +9,12 @@
 * Website: http://awaked.ml
 
 # Categories:
-* [Discord Roles](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Discord-Roles)
+* [Found a bug](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Found-a-bug)
 * [General](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/General)
+* [Getting Discord Roles](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Getting-Discord-Roles)
+* [Getting Staff](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Getting-Staff)
+* [Guild Perks](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Guild-Perks)
+* [Private Channels](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Private-Channels)
+* [Problems with other Members](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Problems-with-other-Members)
+* [Using BOTs](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Using-BOTs)
+* [Website](https://github.com/GitHubTryharder/Awaked-Guild-FAQ/wiki/Website)
