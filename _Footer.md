@@ -1,1 +1,1 @@
-Join Awaked now
+Join Awaked now [HERE](http://awaked.ml)
